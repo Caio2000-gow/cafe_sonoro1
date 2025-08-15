@@ -1,0 +1,80 @@
+body,
+header,
+main,
+footer {
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 80px;
+  font-size: 30px;
+  background-color: #6b4b3e;
+  color: #ffffff;
+}
+
+main {
+  padding-top: 90px;
+  height: calc(100vh - 350px);
+  display: flex;
+  gap: 220px;
+  justify-content: center;
+  background-color: #f5f3f0;
+  color: #000000;
+}
+
+h2 {
+  font-size: 30px;
+}
+
+#lugar,
+#reserva {
+  max-height: 420px;
+  border: 10px solid #cbb89d;
+  border-radius: 10px;
+  padding: 0;
+}
+
+.titulo {
+  margin-top: 10px;
+  display: flex;
+  justify-content: center;
+}
+
+.conteudo {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+p {
+  margin-bottom: 30px;
+  font-size: 24px;
+  margin: 35px;
+}
+
+button {
+  font-size: 24px;
+  background-color: #d98c3b;
+  width: 280px;
+  height: 105px;
+  border-radius: 15px;
+  cursor: pointer;
+  display: block;
+  margin: 0 auto;
+  margin-bottom: 30px;
+}
+
+footer {
+  margin-top: 0;
+  display: flex;
+  justify-content: center;
+  align-items:center ;
+  height: 180px;
+  background-color: #6b4b3e;
+  color: #ffffff;
+
+}
